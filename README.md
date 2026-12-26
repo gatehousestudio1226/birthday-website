@@ -43,7 +43,7 @@ Now you see the files of your copy. Click on **words.js**, then on the **pencil*
 
 <img src="readme/2-words.png" width="560" alt="The file words.js with the pencil in its corner, the words between the marks, and the button Commit changes.">
 
-Free pages on GitHub are public, and so is the file with your letter. If you'd rather keep your words between the two of you, [make a present here instead](https://gatehouse-studio.pages.dev/allaboutyou): there they are only in the link that you send (all but the letter, which doesn't travel in the link).
+Free pages on GitHub are public, and so is the file with your letter. If you'd rather keep your words between the two of you, [make a present here instead](https://gatehouse-studio.pages.dev/allaboutyou): there they are only in the link that you send (all but a letter, which only opens there with our paid key).
 
 ### 3. Add photos, if you like
 
